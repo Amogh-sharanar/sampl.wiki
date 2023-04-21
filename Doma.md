@@ -1,0 +1,1 @@
+<img src="https://github.com/Amogh-sharanar/sampl/blob/main/IMG_20221029_163330.jpg" height=400px width=400px>
